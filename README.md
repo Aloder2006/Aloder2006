@@ -49,7 +49,7 @@ I'm a third-year Computer Artificial Intelligence student at **Menoufia National
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aloder2006&theme=tokyonight&hide_border=true&background=1a1b26&ring=7aa2f7&fire=bb9af7&currStreakLabel=7aa2f7" alt="Contribution streak" />
 
-<img src="https://ghchart.rshah.org/7aa2f7/Aloder2006" width="100%" alt="Contribution heatmap" />
+<img src="https://raw.githubusercontent.com/Aloder2006/Aloder2006/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
 
 </div>
 
