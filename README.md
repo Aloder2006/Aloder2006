@@ -53,4 +53,4 @@ I'm a third-year Computer Artificial Intelligence student at **Menoufia National
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24283b,100:1a1b26&height=110&section=footer&text=Thanks%20for%20stopping%20by&fontSize=18&fontColor=7aa2f7&fontAlignY=72&animation=fadeIn" width="100%" alt="Thanks for stopping by" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:24283b,100:1a1b26&height=110&section=footer&text=Thanks%20for%20stopping%20by&fontSize=18&fontColor=7aa2f7&fontAlignY=72&animation=fadeIn" width="100%" alt="Thanks!" />
